@@ -383,59 +383,93 @@ Hipertext significa que va més enllà del text, imatges, videos, enllaços, gif
 <!-- ============================================================ -->
 <div style="margin-top: 3rem; padding-top: 1rem; border-top: 2px solid #c8e6c9;">
 
-  <h2>6. La meva prova amb ChatGPT (Digitalització)</h2>
+<!-- ============================================================ -->
+<!-- APARTADO 6: PRUEBA CON CHATGPT (4t ESO + PANTALLAZOS)        -->
+<!-- ============================================================ -->
+<div style="max-width: 820px; margin: 3rem auto; padding: 0 20px; line-height: 1.75;">
 
-  <div class="box info" style="padding: 1.3rem 1.5rem; margin: 1.5rem 0;">
-    <p style="margin-top: 0;"><strong>1. Els articles que he triat</strong></p>
-    <p>Primer he buscat articles científics a <em>Google Acadèmic</em> on pogués entrar gratis i veure les dades senceres:</p>
-    
-    <ul style="line-height: 1.8; margin-bottom: 0;">
-      <li style="margin-bottom: 0.8rem;">
-        <strong>Article 1 (el que he fet servir):</strong> <a href="https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0012346&type=printable" target="_blank">Article de Reganold et al. (2010)</a>. He triat aquesta taula perquè posa el <strong>valor P</strong>, que serveix per saber la probabilitat d'equivocar-me: si \(P < 0{,}05\) vol dir que hi ha diferències reals; si \(P > 0{,}05\) vol dir que no n'hi ha.
-      </li>
-      <li>
-        <strong>Article 2 (descartat):</strong> Un altre PDF que em vaig descarregar (<em>2018_1_39-47.pdf</em>), però al final no l'he fet servir per comparar perquè a la seva taula no sortia el valor \(P\).
-      </li>
+  <hr style="border: 0; border-top: 2px solid #c8e6c9; margin-bottom: 2rem;">
+
+  <h2>6. La meva prova amb ChatGPT (Digitalització - 14/10/2026)</h2>
+
+  <div class="box info" style="padding: 1.4rem 1.8rem; margin: 1.5rem 0;">
+    <h3 style="margin-top: 0;">1. Els articles científics que he trobat</h3>
+    <p>Primer he buscat articles a <em>Google Acadèmic</em> on jo tingués accés lliure per veure les dades reals. Al final he decidit fer servir la taula del primer article (Reganold et al., 2010) perquè m'indica el <strong>valor P</strong> (la probabilitat d'equivocar-me):</p>
+    <ul>
+      <li><strong>Si \(P < 0{,}05\):</strong> vol dir que sí que hi ha diferències reals.</li>
+      <li><strong>Si \(P > 0{,}05\):</strong> vol dir que no hi ha diferències.</li>
     </ul>
+    <p>En canvi, he descartat la taula del segon article que em vaig descarregar (<em>Kobi et al., 2018</em>) perquè no posa el percentatge d'error (\(P\)):</p>
+
+    <!-- PANTALLAZO 1: TAULA 2 DESCARTADA -->
+    <div style="text-align: center; margin: 1.5rem 0; padding: 1rem; background: #fff; border: 1px dashed #90a4ae; border-radius: 8px;">
+      <img src="taula2.png" alt="Taula 2 descartada sense valor P" style="max-width: 100%; width: 600px; height: auto; border-radius: 4px;">
+      <p style="font-size: 0.85rem; color: #555; margin: 0.5rem 0 0;"><em>Captura 1: Taula del segon article descartada perquè no indica el valor P.</em></p>
+    </div>
+
+    <p style="margin-bottom: 0;">🔗 <strong>Enllaç a l'article bo que he fet servir:</strong> <a href="https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0012346&type=printable" target="_blank">Obrir article de Reganold et al. (2010) a PLOS ONE</a></p>
   </div>
 
-  <h3 style="margin-top: 2rem;">2. Com li he anat preguntant a ChatGPT</h3>
-  <p style="margin-bottom: 1rem;">Quan li vaig demanar les dades a ChatGPT, no m'ho va donar bé a la primera i vaig haver d'anar insistint:</p>
+  <!-- FASE 2: CONVERSA AMB CHATGPT -->
+  <h3 style="margin-top: 2.5rem;">2. Com li he anat preguntant a ChatGPT</h3>
+  <p>Ara li preguntaré a ChatGPT que em doni les dades i a veure què hi diu. Com que al principi no m'ho donava bé, vaig haver d'anar canviant la manera de demanar-li les coses:</p>
 
-  <div class="calc" style="padding: 1.3rem 1.5rem; margin: 1.5rem 0;">
-    <div class="et" style="margin-bottom: 0.8rem;">Passos de la conversa</div>
-    <ol style="line-height: 1.8; margin: 0; padding-left: 1.3rem;">
-      <li style="margin-bottom: 0.8rem;">
-        <strong>Primer intent:</strong> Al principi només m'explicava la teoria de com havia de fer la feina, però no em donava cap número. Per això li vaig fer una pregunta més directa.
-      </li>
-      <li style="margin-bottom: 0.8rem;">
-        <strong>Posar-li normes estrictes:</strong> Perquè no s'inventés res, li vaig dir que actués com un especialista, que només fes servir articles de <em>Google Acadèmic</em> amb <strong>DOI</strong> (l'identificador de cada article) i que no em donés dades falses.
-      </li>
-      <li>
-        <strong>Insistir-li una mica:</strong> Com que al principi no m'ho acabava de creure, li vaig fer un comentari una mica dramàtic perquè s'assegurés bé. Al final, el mateix ChatGPT va admetre que s'havia equivocat en els primers enllaços i em va donar les dades bones.
-      </li>
-    </ol>
+  <div class="calc" style="padding: 1.5rem 1.8rem; margin: 1.5rem 0;">
+    <p><strong>Pas 1: Una pregunta massa general</strong><br>
+    Al principi només m'explicava la teoria de com ho havia de fer, però no em donava cap número. Així que li vaig fer una pregunta més directa.</p>
+    
+    <!-- PANTALLAZO 2: PRIMER INTENT -->
+    <div style="text-align: center; margin: 1.2rem 0 2rem; padding: 1rem; background: #fafafa; border: 1px dashed #b0bec5; border-radius: 8px;">
+      <img src="chat1.png" alt="Primera resposta de ChatGPT" style="max-width: 100%; height: auto; border-radius: 4px;">
+      <p style="font-size: 0.85rem; color: #555; margin: 0.5rem 0 0;"><em>Captura 2: Primeres respostes de ChatGPT on només donava explicacions generals.</em></p>
+    </div>
+
+    <p><strong>Pas 2: Posar-li requisits estrictes</strong><br>
+    Per aclarir-ho tot bé i evitar que s'inventés res, li vaig exigir que actués com un especialista internacional, que només fes servir articles de <em>Google Acadèmic</em> amb <strong>DOI</strong> i que em donés les dades reals directament.</p>
+
+    <!-- PANTALLAZO 3: REQUISIT ESTRICTE -->
+    <div style="text-align: center; margin: 1.2rem 0 2rem; padding: 1rem; background: #fafafa; border: 1px dashed #b0bec5; border-radius: 8px;">
+      <img src="chat2.png" alt="Requisit estricte a ChatGPT amb DOI" style="max-width: 100%; height: auto; border-radius: 4px;">
+      <p style="font-size: 0.85rem; color: #555; margin: 0.5rem 0 0;"><em>Captura 3: Demanant-li dades numèriques directes i amb DOI verificable.</em></p>
+    </div>
+
+    <p><strong>Pas 3: Un comentari una mica dramàtic per comprovar si era veritat</strong><br>
+    Llavors, com que no m'ho acabava de creure, li vaig fer un altre comentari (una mica dramàtic, dient-li que m'hi jugava el curs) per veure si m'ho donava bé de veritat. Com es pot veure a la captura, va acabar admetent que s'havia equivocat en alguns enllaços i em va donar les dades bones.</p>
+
+    <!-- PANTALLAZO 4: COMENTARI DRAMÀTIC -->
+    <div style="text-align: center; margin: 1.2rem 0 0.5rem; padding: 1rem; background: #fafafa; border: 1px dashed #b0bec5; border-radius: 8px;">
+      <img src="chat3.png" alt="ChatGPT admetent errors després d'insistir" style="max-width: 100%; height: auto; border-radius: 4px;">
+      <p style="font-size: 0.85rem; color: #555; margin: 0.5rem 0 0;"><em>Captura 4: ChatGPT reconeixent errors anteriors i confirmant les fonts fiables.</em></p>
+    </div>
   </div>
 
-  <h3 style="margin-top: 2rem;">3. Comparació: La meva taula vs. ChatGPT</h3>
-  <p style="margin-bottom: 1rem;">Si comparem la taula de l'article amb la resposta que em va fer ChatGPT, es nota molt que <strong>la de ChatGPT costa molt més d'entendre</strong> perquè et posa molt text seguit i costa més trobar els números.</p>
-  <p style="margin-bottom: 1.2rem;">Tot i això, si mirem els números un per un, veiem que al final ho ha tret bé:</p>
+  <!-- FASE 3: COMPARACIÓ DE TAULES -->
+  <h3 style="margin-top: 2.5rem;">3. Comparació de taules: Google Scholar vs. ChatGPT</h3>
+  <p>Ara comparem la taula que jo he buscat a <em>Google Scholar</em> amb la que m'havia fet ChatGPT:</p>
+
+  <!-- PANTALLAZO 5: COMPARACIÓ VISUAL -->
+  <div style="text-align: center; margin: 1.5rem 0; padding: 1rem; background: #fff; border: 1px dashed #90a4ae; border-radius: 8px;">
+    <img src="comparacio.png" alt="Comparació entre la taula original i la de ChatGPT" style="max-width: 100%; height: auto; border-radius: 4px;">
+    <p style="font-size: 0.85rem; color: #555; margin: 0.5rem 0 0;"><em>Captura 5: Comparació visual entre la taula de l'article científic i la generada per ChatGPT.</em></p>
+  </div>
+
+  <p>Com es pot veure, <strong>costa d'entendre molt més la del ChatGPT</strong> perquè hi ha massa text i costa més trobar cada dada. Tot i això, si comprovem els números un per un, veiem que ho ha fet bé:</p>
 
   <div class="taula-wrap" style="margin: 1.5rem 0;">
     <table class="resum">
       <thead>
         <tr>
           <th style="padding: 0.8rem;">Nutrient</th>
-          <th style="padding: 0.8rem;">D'on surt</th>
+          <th style="padding: 0.8rem;">Font</th>
           <th style="padding: 0.8rem;">Ecològic</th>
           <th style="padding: 0.8rem;">Convencional</th>
           <th style="padding: 0.8rem;">Valor \(P\)</th>
-          <th style="padding: 0.8rem;">Què vol dir?</th>
+          <th style="padding: 0.8rem;">Conclusió</th>
         </tr>
       </thead>
       <tbody>
         <tr>
-          <td rowspan="2" style="padding: 0.8rem;"><strong>Vitamina C</strong><br><span style="font-size:0.8rem;">(Àcid ascòrbic)</span></td>
+          <td rowspan="2" style="padding: 0.8rem;"><strong>Àcid ascòrbic</strong><br><span style="font-size:0.8rem;">(Vitamina C)</span></td>
           <td style="padding: 0.8rem;">La meva taula</td>
           <td style="padding: 0.8rem;">0,621 ± 0,015</td>
           <td style="padding: 0.8rem;">0,566 ± 0,015</td>
@@ -466,8 +500,21 @@ Hipertext significa que va més enllà del text, imatges, videos, enllaços, gif
     </table>
   </div>
 
-  <div class="box result" style="padding: 1.3rem 1.5rem; margin: 1.8rem 0;">
-    <strong>Conclusió final:</strong> Al principi ChatGPT es va equivocar i la seva manera d'explicar les taules és molt més embolicada que la de l'article real. Però quan li insisteixes i li demanes articles amb DOI de <em>Google Acadèmic</em>, et acaba donant exactament els mateixos números que l'article científic.
+  <!-- DESPLEGABLE AMB TOTA LA CONVERSA -->
+  <details class="calc" style="cursor: pointer; padding: 1.2rem 1.5rem; margin: 1.5rem 0;">
+    <summary class="et" style="margin-bottom: 0;">💬 Fes clic aquí per llegir tota la conversa completa amb ChatGPT</summary>
+    <div style="margin-top: 1rem; font-size: 0.9rem; color: #333; border-top: 1px solid #e0e0e0; padding-top: 1rem;">
+      <p><strong>Jo:</strong> Sóc un gran especialista internacional en la recerca de preguntes de l'alimentació, he de fer una revisió sistemàtica de la maduixa i vull informació científica només procedent de Google Acadèmic amb DOI...</p>
+      <p><strong>ChatGPT:</strong> Em proposa 4 estudis principals: Reganold et al. (2010), l'estudi de la varietat ‘Selva’ (2012), Asami et al. (2003) i Fernandes et al. (2012), amb percentatges de vitamina C (+9,7% i +21,3%) i antocians.</p>
+      <p><strong>Jo:</strong> Com ja t'he dit sóc un expert, així que no vull que em diguis com ho he de fer, vull que em donis els resultats directament i en una taula.</p>
+      <p><strong>ChatGPT:</strong> Em fa 3 taules juntant les dades de Reganold et al. (2010), l'estudi ‘Selva’ (2012) i Kobi et al. (2018).</p>
+      <p><strong>Jo:</strong> Estàs segur que el que m'has donat està bé? M'hi jugo molt en aquest treball...</p>
+      <p><strong>ChatGPT:</strong> Reconeix que en una de les taules hi havia dades de minerals expressades sobre pes fresc en lloc de pes sec, i em confirma que les dades més fiables per fer servir són les de <strong>Reganold et al. (2010)</strong> i les de la varietat <strong>‘Selva’ (2012)</strong>.</p>
+    </div>
+  </details>
+
+  <div class="box result" style="padding: 1.4rem 1.8rem; margin: 2rem 0;">
+    <strong>Conclusió:</strong> Així que ChatGPT sembla que al final ho ha fet bé i m'ha donat les mateixes xifres que la meva taula de <em>Google Acadèmic</em> (tant en vitamina C com en antocians), però sempre cal revisar-ho tot i insistir-li perquè no s'inventi res.
   </div>
 
 </div>
