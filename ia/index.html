@@ -381,83 +381,93 @@ Hipertext significa que va més enllà del text, imatges, videos, enllaços, gif
 </body>
 </html>
 <!-- ============================================================ -->
-<h2>6. Procés de recerca i verificació amb ChatGPT (Digitalització)</h2>
+<div style="margin-top: 3rem; padding-top: 1rem; border-top: 2px solid #c8e6c9;">
 
-<div class="box info">
-  <strong>1. Selecció d'articles científics amb accés obert.</strong><br>
-  Per contrastar les dades reals amb la intel·ligència artificial, primer he cercat estudis a <em>Google Acadèmic</em> on tingués accés complet al text i a les taules originals:
-  <ul style="margin: .5rem 0 0;">
-    <li><strong>Article seleccionat (Reganold et al., 2010):</strong> <a href="https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0012346&type=printable" target="_blank">Accés directe a l'article complet (PLOS ONE)</a>. He triat aquesta taula perquè inclou el <strong>valor \(P\)</strong> (el marge o probabilitat d'error): si \(P < 0{,}05\) hi ha diferències significatives; si \(P > 0{,}05\) no n'hi ha.</li>
-    <li><strong>Segon article revisat (descartat):</strong> Article en PDF local (<em>2018_1_39-47.pdf</em>). L'he descartat per fer la comparació perquè la seva taula no inclou el valor \(P\) i, per tant, no permet saber el percentatge d'error estadístic.</li>
-  </ul>
+  <h2>6. La meva prova amb ChatGPT (Digitalització)</h2>
+
+  <div class="box info" style="padding: 1.3rem 1.5rem; margin: 1.5rem 0;">
+    <p style="margin-top: 0;"><strong>1. Els articles que he triat</strong></p>
+    <p>Primer he buscat articles científics a <em>Google Acadèmic</em> on pogués entrar gratis i veure les dades senceres:</p>
+    
+    <ul style="line-height: 1.8; margin-bottom: 0;">
+      <li style="margin-bottom: 0.8rem;">
+        <strong>Article 1 (el que he fet servir):</strong> <a href="https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0012346&type=printable" target="_blank">Article de Reganold et al. (2010)</a>. He triat aquesta taula perquè posa el <strong>valor P</strong>, que serveix per saber la probabilitat d'equivocar-me: si \(P < 0{,}05\) vol dir que hi ha diferències reals; si \(P > 0{,}05\) vol dir que no n'hi ha.
+      </li>
+      <li>
+        <strong>Article 2 (descartat):</strong> Un altre PDF que em vaig descarregar (<em>2018_1_39-47.pdf</em>), però al final no l'he fet servir per comparar perquè a la seva taula no sortia el valor \(P\).
+      </li>
+    </ul>
+  </div>
+
+  <h3 style="margin-top: 2rem;">2. Com li he anat preguntant a ChatGPT</h3>
+  <p style="margin-bottom: 1rem;">Quan li vaig demanar les dades a ChatGPT, no m'ho va donar bé a la primera i vaig haver d'anar insistint:</p>
+
+  <div class="calc" style="padding: 1.3rem 1.5rem; margin: 1.5rem 0;">
+    <div class="et" style="margin-bottom: 0.8rem;">Passos de la conversa</div>
+    <ol style="line-height: 1.8; margin: 0; padding-left: 1.3rem;">
+      <li style="margin-bottom: 0.8rem;">
+        <strong>Primer intent:</strong> Al principi només m'explicava la teoria de com havia de fer la feina, però no em donava cap número. Per això li vaig fer una pregunta més directa.
+      </li>
+      <li style="margin-bottom: 0.8rem;">
+        <strong>Posar-li normes estrictes:</strong> Perquè no s'inventés res, li vaig dir que actués com un especialista, que només fes servir articles de <em>Google Acadèmic</em> amb <strong>DOI</strong> (l'identificador de cada article) i que no em donés dades falses.
+      </li>
+      <li>
+        <strong>Insistir-li una mica:</strong> Com que al principi no m'ho acabava de creure, li vaig fer un comentari una mica dramàtic perquè s'assegurés bé. Al final, el mateix ChatGPT va admetre que s'havia equivocat en els primers enllaços i em va donar les dades bones.
+      </li>
+    </ol>
+  </div>
+
+  <h3 style="margin-top: 2rem;">3. Comparació: La meva taula vs. ChatGPT</h3>
+  <p style="margin-bottom: 1rem;">Si comparem la taula de l'article amb la resposta que em va fer ChatGPT, es nota molt que <strong>la de ChatGPT costa molt més d'entendre</strong> perquè et posa molt text seguit i costa més trobar els números.</p>
+  <p style="margin-bottom: 1.2rem;">Tot i això, si mirem els números un per un, veiem que al final ho ha tret bé:</p>
+
+  <div class="taula-wrap" style="margin: 1.5rem 0;">
+    <table class="resum">
+      <thead>
+        <tr>
+          <th style="padding: 0.8rem;">Nutrient</th>
+          <th style="padding: 0.8rem;">D'on surt</th>
+          <th style="padding: 0.8rem;">Ecològic</th>
+          <th style="padding: 0.8rem;">Convencional</th>
+          <th style="padding: 0.8rem;">Valor \(P\)</th>
+          <th style="padding: 0.8rem;">Què vol dir?</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td rowspan="2" style="padding: 0.8rem;"><strong>Vitamina C</strong><br><span style="font-size:0.8rem;">(Àcid ascòrbic)</span></td>
+          <td style="padding: 0.8rem;">La meva taula</td>
+          <td style="padding: 0.8rem;">0,621 ± 0,015</td>
+          <td style="padding: 0.8rem;">0,566 ± 0,015</td>
+          <td style="padding: 0.8rem;">0,009</td>
+          <td class="ok" rowspan="2" style="padding: 0.8rem;">✅ Hi ha diferències<br><span style="font-size:0.8rem;">(P &lt; 0,05)</span></td>
+        </tr>
+        <tr>
+          <td style="padding: 0.8rem;">ChatGPT</td>
+          <td style="padding: 0.8rem;">0,621 ± 0,015</td>
+          <td style="padding: 0.8rem;">0,566 ± 0,015</td>
+          <td style="padding: 0.8rem;">0,009</td>
+        </tr>
+        <tr>
+          <td rowspan="2" style="padding: 0.8rem;"><strong>Antocians</strong></td>
+          <td style="padding: 0.8rem;">La meva taula</td>
+          <td style="padding: 0.8rem;">205 ± 19,4</td>
+          <td style="padding: 0.8rem;">192 ± 19,4</td>
+          <td style="padding: 0.8rem;">0,103</td>
+          <td class="no" rowspan="2" style="padding: 0.8rem;">❌ No hi ha diferències<br><span style="font-size:0.8rem;">(P &gt; 0,05)</span></td>
+        </tr>
+        <tr>
+          <td style="padding: 0.8rem;">ChatGPT</td>
+          <td style="padding: 0.8rem;">205 ± 19,4</td>
+          <td style="padding: 0.8rem;">192 ± 19,4</td>
+          <td style="padding: 0.8rem;">0,103</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="box result" style="padding: 1.3rem 1.5rem; margin: 1.8rem 0;">
+    <strong>Conclusió final:</strong> Al principi ChatGPT es va equivocar i la seva manera d'explicar les taules és molt més embolicada que la de l'article real. Però quan li insisteixes i li demanes articles amb DOI de <em>Google Acadèmic</em>, et acaba donant exactament els mateixos números que l'article científic.
+  </div>
+
 </div>
-
-<h3>2. Evolució de la conversa i les preguntes (prompts) a ChatGPT</h3>
-<p>Quan he demanat les dades a ChatGPT, no me les ha donat bé a la primera i he hagut d'anar ajustant la meva manera de preguntar en quatre fases:</p>
-
-<div class="calc">
-  <div class="et">Passos seguits amb la IA</div>
-  <ol style="margin: .3rem 0;">
-    <li><strong>Pregunta inicial (massa general):</strong> Al principi només m'explicava la teoria de com s'ha de fer una revisió sistemàtica, però no em donava cap dada numèrica.</li>
-    <li><strong>Pregunta més directa:</strong> Li vaig demanar concretament la comparació de nutrients (vitamines, minerals, polifenols i carotenoides) entre maduixes ecològiques i convencionals.</li>
-    <li><strong>Requisit estricte (rol d'especialista):</strong> Per evitar al·lucinacions, li vaig exigir actuar com un especialista internacional, utilitzar <strong>només fonts de Google Acadèmic amb identificador DOI</strong> i no inventar-se cap xifra.</li>
-    <li><strong>Insistència i verificació:</strong> En veure que dubtava o cometia errors amb els primers articles, li vaig fer un comentari més contundent perquè revisés bé les fonts. Finalment, la mateixa IA va reconèixer que s'havia equivocat en els primers enllaços i em va acabar facilitant les dades correctes.</li>
-  </ol>
-</div>
-
-<h3>3. Comparació visual: Taula original vs. Resposta de ChatGPT</h3>
-<p>En posar cara a cara la taula de l'article de <em>Google Acadèmic</em> i la resposta generada per ChatGPT, s'observa que <strong>la taula de ChatGPT costa molt més d'entendre</strong> perquè presenta la informació en blocs de text llargs i poc visuals, mentre que la taula científica original permet veure totes les variables d'un sol cop d'ull.</p>
-
-<p>Tot i ser més feixuga de llegir, en comprovar els números un per un veiem que <strong>ChatGPT ha extret les dades exactes de l'article</strong>:</p>
-
-<div class="taula-wrap">
-  <table class="resum">
-    <thead>
-      <tr>
-        <th>Nutrient analitzat</th>
-        <th>Font de les dades</th>
-        <th>Maduixa Ecològica</th>
-        <th>Maduixa Convencional</th>
-        <th>Valor \(P\)</th>
-        <th>Resultat estadístic (\(α = 0{,}05\))</th>
-      </tr>
-    </thead>
-    <tbody>
-      <tr>
-        <td rowspan="2"><strong>Àcid ascòrbic</strong><br><span style="font-size:.8rem">(Vitamina C, mg/g)</span></td>
-        <td>Taula original (Google Acadèmic)</td>
-        <td>0,621 ± 0,015</td>
-        <td>0,566 ± 0,015</td>
-        <td>0,009</td>
-        <td class="ok" rowspan="2">✅ \(P < 0{,}05\)<br>Hi ha diferències</td>
-      </tr>
-      <tr>
-        <td>Resposta de ChatGPT</td>
-        <td>0,621 ± 0,015</td>
-        <td>0,566 ± 0,015</td>
-        <td>0,009</td>
-      </tr>
-      <tr>
-        <td rowspan="2"><strong>Antocians</strong><br><span style="font-size:.8rem">(µg P-3-Glc/g)</span></td>
-        <td>Taula original (Google Acadèmic)</td>
-        <td>205 ± 19,4</td>
-        <td>192 ± 19,4</td>
-        <td>0,103</td>
-        <td class="no" rowspan="2">❌ \(P > 0{,}05\)<br>No hi ha diferències</td>
-      </tr>
-      <tr>
-        <td>Resposta de ChatGPT</td>
-        <td>205 ± 19,4</td>
-        <td>192 ± 19,4</td>
-        <td>0,103</td>
-      </tr>
-    </tbody>
-  </table>
-</div>
-
-<div class="box result">
-  <strong>Valoració final de la comparació:</strong> Tot i que al principi ChatGPT cometia errors i el seu format és molt més difícil de llegir que l'article original, quan se li exigeix rigor científic i <strong>referències amb DOI</strong> acaba donant exactament les mateixes xifres que <em>Google Acadèmic</em> (tant en la vitamina C, on sí que hi ha diferències significatives, com en els antocians, on \(P = 0{,}103\) indica que no n'hi ha). Això demostra que la IA és útil si se la guia bé, però sempre cal verificar les dades amb la font original.
-</div>    });
-  </script>
-</body>
-</html>
