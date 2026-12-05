@@ -28,7 +28,7 @@ window.MathJax = {
     --gris: #f5f5f5;
     --text: #1a1a1a;
   }
-  * { box-sizing: border-box; }
+- { box-sizing: border-box; }
   body {
     font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
     max-width: 1000px;
@@ -174,6 +174,18 @@ window.MathJax = {
   pagar. Si pagues tothom té accés a la revista només al teu article concret, i si no ho fas les persones han de pagar per veure l'article</p>
   <p>Reganold J., Andrews P., Reeve R., Carpenter-Boggs L., Schadt C., Alldredge R., Ross C., Davies N., Zhou j. (2010) Fruit and Soil Quality of Organic and Conventional
 Strawberry Agroecosystems PLoS one. <a href=https://doi.org/10.1371/journal.pone.0012346> DOI</a></p> 
+
+  <hr style="border: 0; border-top: 1px solid #ffe082; margin: 1.2rem 0;">
+
+  <p><strong>La taula de la distribució <em>t</em> de Student i com s'utilitza:</strong></p>
+  <img src="taula-t-student.png" alt="Taula de valors crítics de la distribució t de Student" style="max-width: 100%; height: auto; display: block; margin: 0.8rem auto; border-radius: 6px; border: 1px solid #e0e0e0;">
+  <p>Per comprovar si la diferència observada entre la mitjana de les maduixes ecològiques i la de les convencionals és real o bé es deu simplement a l'atzar del mostreig, s'utilitza la <strong>taula de valors crítics de la <em>t</em> de Student</strong> (inventada per William Sealy Gosset sota el pseudònim «Student» l'any 1908 per treballar amb mostres petites). Aquesta taula ens proporciona el <strong>valor llindar (\(t_{\text{crit}}\))</strong> que el nostre estadístic calculat ha de superar per poder afirmar que hi ha diferències estadísticament significatives.</p>
+  <p>Per llegir-la correctament cal creuar dues dades fonamentals:</p>
+  <ul style="margin: .4rem 0 .8rem;">
+    <li><strong>Els graus de llibertat (\(df\) o \(\nu\), a la columna vertical de l'esquerra):</strong> Indiquen quanta informació independent tenim en la mostra. Com més gran és la mida de la mostra (\(n\)), més graus de llibertat tenim i més s'assembla la corba de Student a una distribució normal (campana de Gauss), fent que el valor crític exigit sigui cada vegada més baix. En el nostre estudi amb \(df = 22\), ens situem a la fila corresponent al 22.</li>
+    <li><strong>El nivell de significació (\(\alpha\), a la fila horitzontal superior):</strong> Representa el marge màxim d'error de tipus I que estem disposats a assumir (és a dir, la probabilitat de concloure que hi ha diferència quan en realitat no n'hi ha). En ciències experimentals i agronomia s'utilitza per conveni un <strong>\(\alpha = 0{,}05\)</strong> (un 5% d'error màxim, equivalent a un nivell de confiança del 95%). A la taula cal vigilar molt si estem fent un <strong>contrast bilateral</strong> (dues cues, on \(\alpha\) es divideix en \(\alpha/2 = 0{,}025\) a cada extrem i dona \(t_{\text{crit}} = 2{,}080\)) o un <strong>contrast unilateral</strong> (una sola cua, on tot el 5% es concentra en una direcció i dona \(t_{\text{crit}} = 1{,}721\)).</li>
+  </ul>
+  <p style="margin-bottom: 0;">Una vegada obtingut aquest valor de referència a la taula, la regla de decisió és directa: si el valor absolut de la nostra \(t\) calculada és <strong>més gran</strong> que el \(t_{\text{crit}}\) de la taula (\(t &gt; t_{\text{crit}}\)), ens situem a la regió crítica, rebutgem la hipòtesi nul·la (\(H_0\)) i demostrem que la diferència entre cultius és estadísticament significativa; en canvi, si \(t &lt; t_{\text{crit}}\), no tenim prou evidència per descartar l'atzar.</p>
 </div>
 
 <!-- ============================================================ -->
