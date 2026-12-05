@@ -28,7 +28,7 @@ window.MathJax = {
     --gris: #f5f5f5;
     --text: #1a1a1a;
   }
-  * { box-sizing: border-box; }
+- { box-sizing: border-box; }
   body {
     font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
     max-width: 1000px;
@@ -166,91 +166,230 @@ window.MathJax = {
   <strong>vitamina C (mg/g)</strong> en maduixes ecològiques vs. convencionals. L'article dóna
   <strong>mitjana</strong>, <strong>desviació estàndard (SD)</strong> i <strong>mida de mostra (n)</strong>
   per a cada grup. Pots veure les dades de l'article a en la següent captura de pantalla: 
-<img src="taula maduixa buena .png" style="max-width: 100%; height: auto; display: block; margin: 0.8rem 0;">
-  <p>La taula anterior prové de l'article científic que citem en estil APA7 que es molt utlitzat en educació i psicologia perquè
+<img src="taula maduixa buena .png">
+  <p>La taula anterior prové de l'article científic que citem  en estil APA7 que  es molt utlitzat en educació i psicologia perquè
   va ser creat per l'Associació Americana de Psicòlegs en la seva edició. En enginyeria s'utilitza l'estil de cites IEEE que és de 
   l'institut d'enginyers elèctrics i electrònics.
-  Publicar una revista d'aquestes pot soposar 3.000\$, hi ha algunes revistes gratuites i algunes revistes híbrides que pots decidir pagar o no
+  Publicar una revista d'aquestes pot soposar 3.000$, hi ha algunes  revistes gratuites i algunes revistes híbrides que pots decidir pagar o no
   pagar. Si pagues tothom té accés a la revista només al teu article concret, i si no ho fas les persones han de pagar per veure l'article</p>
   <p>Reganold J., Andrews P., Reeve R., Carpenter-Boggs L., Schadt C., Alldredge R., Ross C., Davies N., Zhou j. (2010) Fruit and Soil Quality of Organic and Conventional
-Strawberry Agroecosystems PLoS one. <a href="https://doi.org/10.1371/journal.pone.0012346" target="_blank">DOI</a></p> 
+Strawberry Agroecosystems PLoS one. <a href=https://doi.org/10.1371/journal.pone.0012346> DOI</a></p> 
 
   <hr style="border: 0; border-top: 1px solid #ffe082; margin: 1.2rem 0;">
 
   <p><strong>La taula de la distribució <em>t</em> de Student i com s'utilitza:</strong></p>
+  <!-- TAULA REAL COMPLETA DE LA DISTRIBUCIÓ T DE STUDENT AMB EL TEU CAS MARCAT -->
+<div class="taula-wrap" style="margin: 1.2rem 0;">
+  <table class="resum" style="min-width: 650px; font-size: 0.85rem;">
+    <thead>
+      <tr>
+        <th rowspan="2" style="background: #263238;">df<br><span style="font-size:0.72rem; font-weight:normal;">(Graus llibertat)</span></th>
+        <th style="background: #37474f;">1 cua: 0,25<br><span style="font-size:0.72rem; font-weight:normal;">2 cues: 0,50</span></th>
+        <th style="background: #37474f;">1 cua: 0,10<br><span style="font-size:0.72rem; font-weight:normal;">2 cues: 0,20</span></th>
+        <th style="background: #1565c0;">1 cua: 0,05<br><span style="font-size:0.72rem; font-weight:normal;">2 cues: 0,10</span></th>
+        <th style="background: #2e7d32;">1 cua: 0,025<br><span style="font-size:0.72rem; font-weight:normal;">2 cues: 0,05</span></th>
+        <th style="background: #37474f;">1 cua: 0,01<br><span style="font-size:0.72rem; font-weight:normal;">2 cues: 0,02</span></th>
+        <th style="background: #37474f;">1 cua: 0,005<br><span style="font-size:0.72rem; font-weight:normal;">2 cues: 0,01</span></th>
+        <th style="background: #37474f;">1 cua: 0,0005<br><span style="font-size:0.72rem; font-weight:normal;">2 cues: 0,001</span></th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><td><strong>1</strong></td><td>1,000</td><td>3,078</td><td>6,314</td><td>12,706</td><td>31,821</td><td>63,657</td><td>636,619</td></tr>
+      <tr><td><strong>2</strong></td><td>0,816</td><td>1,886</td><td>2,920</td><td>4,303</td><td>6,965</td><td>9,925</td><td>31,599</td></tr>
+      <tr><td><strong>3</strong></td><td>0,765</td><td>1,638</td><td>2,353</td><td>3,182</td><td>4,541</td><td>5,841</td><td>12,924</td></tr>
+      <tr><td><strong>4</strong></td><td>0,741</td><td>1,533</td><td>2,132</td><td>2,776</td><td>3,747</td><td>4,604</td><td>8,610</td></tr>
+      <tr><td><strong>5</strong></td><td>0,727</td><td>1,476</td><td>2,015</td><td>2,571</td><td>3,365</td><td>4,032</td><td>6,869</td></tr>
+      <tr><td><strong>6</strong></td><td>0,718</td><td>1,440</td><td>1,943</td><td>2,447</td><td>3,143</td><td>3,707</td><td>5,959</td></tr>
+      <tr><td><strong>7</strong></td><td>0,711</td><td>1,415</td><td>1,895</td><td>2,365</td><td>2,998</td><td>3,499</td><td>5,408</td></tr>
+      <tr><td><strong>8</strong></td><td>0,706</td><td>1,397</td><td>1,860</td><td>2,306</td><td>2,896</td><td>3,355</td><td>5,041</td></tr>
+      <tr><td><strong>9</strong></td><td>0,703</td><td>1,383</td><td>1,833</td><td>2,262</td><td>2,821</td><td>3,250</td><td>4,781</td></tr>
+      <tr><td><strong>10</strong></td><td>0,700</td><td>1,372</td><td>1,812</td><td>2,228</td><td>2,764</td><td>3,169</td><td>4,587</td></tr>
+      <tr><td><strong>11</strong></td><td>0,697</td><td>1,363</td><td>1,796</td><td>2,201</td><td>2,718</td><td>3,106</td><td>4,437</td></tr>
+      <tr><td><strong>12</strong></td><td>0,695</td><td>1,356</td><td>1,782</td><td>2,179</td><td>2,681</td><td>3,055</td><td>4,318</td></tr>
+      <tr><td><strong>13</strong></td><td>0,694</td><td>1,350</td><td>1,771</td><td>2,160</td><td>2,650</td><td>3,012</td><td>4,221</td></tr>
+      <tr><td><strong>14</strong></td><td>0,692</td><td>1,345</td><td>1,761</td><td>2,145</td><td>2,624</td><td>2,977</td><td>4,140</td></tr>
+      <tr><td><strong>15</strong></td><td>0,691</td><td>1,341</td><td>1,753</td><td>2,131</td><td>2,602</td><td>2,947</td><td>4,073</td></tr>
+      <tr><td><strong>16</strong></td><td>0,690</td><td>1,337</td><td>1,746</td><td>2,120</td><td>2,583</td><td>2,921</td><td>4,015</td></tr>
+      <tr><td><strong>17</strong></td><td>0,689</td><td>1,333</td><td>1,740</td><td>2,110</td><td>2,567</td><td>2,898</td><td>3,965</td></tr>
+      <tr><td><strong>18</strong></td><td>0,688</td><td>1,330</td><td>1,734</td><td>2,101</td><td>2,552</td><td>2,878</td><td>3,922</td></tr>
+      <tr><td><strong>19</strong></td><td>0,688</td><td>1,328</td><td>1,729</td><td>2,093</td><td>2,539</td><td>2,861</td><td>3,883</td></tr>
+      <tr><td><strong>20</strong></td><td>0,687</td><td>1,325</td><td>1,725</td><td>2,086</td><td>2,528</td><td>2,845</td><td>3,850</td></tr>
+      <tr><td><strong>21</strong></td><td>0,686</td><td>1,323</td><td>1,721</td><td>2,080</td><td>2,518</td><td>2,831</td><td>3,819</td></tr>
 
-  <!-- TAULA REAL COMPLETA DE LA DISTRIBUCIÓ T DE STUDENT AMB EL TEU CAS MARCAT (df = 24) -->
-  <div class="taula-wrap" style="margin: 1.2rem 0;">
-    <table class="resum" style="min-width: 650px; font-size: 0.85rem;">
-      <thead>
-        <tr>
-          <th rowspan="2" style="background: #263238;">\(df\)<br><span style="font-size:0.72rem; font-weight:normal;">(Graus llibertat)</span></th>
-          <th style="background: #37474f;">1 cua: 0,25<br><span style="font-size:0.72rem; font-weight:normal;">2 cues: 0,50</span></th>
-          <th style="background: #37474f;">1 cua: 0,10<br><span style="font-size:0.72rem; font-weight:normal;">2 cues: 0,20</span></th>
-          <th style="background: #1565c0;">1 cua: 0,05<br><span style="font-size:0.72rem; font-weight:normal;">2 cues: 0,10</span></th>
-          <th style="background: #2e7d32;">1 cua: 0,025<br><span style="font-size:0.72rem; font-weight:normal;">2 cues: 0,05</span></th>
-          <th style="background: #37474f;">1 cua: 0,01<br><span style="font-size:0.72rem; font-weight:normal;">2 cues: 0,02</span></th>
-          <th style="background: #37474f;">1 cua: 0,005<br><span style="font-size:0.72rem; font-weight:normal;">2 cues: 0,01</span></th>
-          <th style="background: #37474f;">1 cua: 0,0005<br><span style="font-size:0.72rem; font-weight:normal;">2 cues: 0,001</span></th>
-        </tr>
-      </thead>
-      <tbody>
-        <tr><td><strong>1</strong></td><td>1,000</td><td>3,078</td><td>6,314</td><td>12,706</td><td>31,821</td><td>63,657</td><td>636,619</td></tr>
-        <tr><td><strong>2</strong></td><td>0,816</td><td>1,886</td><td>2,920</td><td>4,303</td><td>6,965</td><td>9,925</td><td>31,599</td></tr>
-        <tr><td><strong>3</strong></td><td>0,765</td><td>1,638</td><td>2,353</td><td>3,182</td><td>4,541</td><td>5,841</td><td>12,924</td></tr>
-        <tr><td><strong>4</strong></td><td>0,741</td><td>1,533</td><td>2,132</td><td>2,776</td><td>3,747</td><td>4,604</td><td>8,610</td></tr>
-        <tr><td><strong>5</strong></td><td>0,727</td><td>1,476</td><td>2,015</td><td>2,571</td><td>3,365</td><td>4,032</td><td>6,869</td></tr>
-        <tr><td><strong>6</strong></td><td>0,718</td><td>1,440</td><td>1,943</td><td>2,447</td><td>3,143</td><td>3,707</td><td>5,959</td></tr>
-        <tr><td><strong>7</strong></td><td>0,711</td><td>1,415</td><td>1,895</td><td>2,365</td><td>2,998</td><td>3,499</td><td>5,408</td></tr>
-        <tr><td><strong>8</strong></td><td>0,706</td><td>1,397</td><td>1,860</td><td>2,306</td><td>2,896</td><td>3,355</td><td>5,041</td></tr>
-        <tr><td><strong>9</strong></td><td>0,703</td><td>1,383</td><td>1,833</td><td>2,262</td><td>2,821</td><td>3,250</td><td>4,781</td></tr>
-        <tr><td><strong>10</strong></td><td>0,700</td><td>1,372</td><td>1,812</td><td>2,228</td><td>2,764</td><td>3,169</td><td>4,587</td></tr>
-        <tr><td><strong>11</strong></td><td>0,697</td><td>1,363</td><td>1,796</td><td>2,201</td><td>2,718</td><td>3,106</td><td>4,437</td></tr>
-        <tr><td><strong>12</strong></td><td>0,695</td><td>1,356</td><td>1,782</td><td>2,179</td><td>2,681</td><td>3,055</td><td>4,318</td></tr>
-        <tr><td><strong>13</strong></td><td>0,694</td><td>1,350</td><td>1,771</td><td>2,160</td><td>2,650</td><td>3,012</td><td>4,221</td></tr>
-        <tr><td><strong>14</strong></td><td>0,692</td><td>1,345</td><td>1,761</td><td>2,145</td><td>2,624</td><td>2,977</td><td>4,140</td></tr>
-        <tr><td><strong>15</strong></td><td>0,691</td><td>1,341</td><td>1,753</td><td>2,131</td><td>2,602</td><td>2,947</td><td>4,073</td></tr>
-        <tr><td><strong>16</strong></td><td>0,690</td><td>1,337</td><td>1,746</td><td>2,120</td><td>2,583</td><td>2,921</td><td>4,015</td></tr>
-        <tr><td><strong>17</strong></td><td>0,689</td><td>1,333</td><td>1,740</td><td>2,110</td><td>2,567</td><td>2,898</td><td>3,965</td></tr>
-        <tr><td><strong>18</strong></td><td>0,688</td><td>1,330</td><td>1,734</td><td>2,101</td><td>2,552</td><td>2,878</td><td>3,922</td></tr>
-        <tr><td><strong>19</strong></td><td>0,688</td><td>1,328</td><td>1,729</td><td>2,093</td><td>2,539</td><td>2,861</td><td>3,883</td></tr>
-        <tr><td><strong>20</strong></td><td>0,687</td><td>1,325</td><td>1,725</td><td>2,086</td><td>2,528</td><td>2,845</td><td>3,850</td></tr>
-        <tr><td><strong>21</strong></td><td>0,686</td><td>1,323</td><td>1,721</td><td>2,080</td><td>2,518</td><td>2,831</td><td>3,819</td></tr>
-        <tr><td><strong>22</strong></td><td>0,686</td><td>1,321</td><td>1,717</td><td>2,074</td><td>2,508</td><td>2,819</td><td>3,792</td></tr>
-        <tr><td><strong>23</strong></td><td>0,685</td><td>1,319</td><td>1,714</td><td>2,069</td><td>2,500</td><td>2,807</td><td>3,768</td></tr>
+      <!-- FILA EXACTA DEL TEU CAS: df = 22 -->
+      <tr style="background-color: #fff9c4; border-top: 2.5px solid #f57c00; border-bottom: 2.5px solid #f57c00;">
+        <td style="background-color: #ffe082; color: #000;"><strong>👉 22</strong></td>
+        <td>0,686</td>
+        <td>1,321</td>
+        <td style="background-color: #bbdefb; color: #0d47a1; font-weight: 700; border: 2px solid #1565c0;">
+          1,717<br><span style="font-size:0.68rem; background:#1565c0; color:#fff; padding:1px 4px; border-radius:3px;">Unilateral (α=0,05)</span>
+        </td>
+        <td style="background-color: #c8e6c9; color: #1b5e20; font-weight: 700; border: 2px solid #2e7d32;">
+          2,074<br><span style="font-size:0.68rem; background:#2e7d32; color:#fff; padding:1px 4px; border-radius:3px;">Bilateral (α=0,05)</span>
+        </td>
+        <td>2,508</td>
+        <td>2,819</td>
+        <td>3,792</td>
+      </tr>
 
-        <!-- FILA EXACTA DEL TEU CAS: df = 24 -->
-        <tr style="background-color: #fff9c4; border-top: 2.5px solid #f57c00; border-bottom: 2.5px solid #f57c00;">
-          <td style="background-color: #ffe082; color: #000;"><strong>👉 24</strong></td>
-          <td>0,685</td>
-          <td>1,318</td>
-          <td style="background-color: #bbdefb; color: #0d47a1; font-weight: 700; border: 2px solid #1565c0;">
-            1,711<br><span style="font-size:0.68rem; background:#1565c0; color:#fff; padding:1px 4px; border-radius:3px;">Unilateral (α=0,05)</span>
-          </td>
-          <td style="background-color: #c8e6c9; color: #1b5e20; font-weight: 700; border: 2px solid #2e7d32;">
-            2,064<br><span style="font-size:0.68rem; background:#2e7d32; color:#fff; padding:1px 4px; border-radius:3px;">Bilateral (α=0,05)</span>
-          </td>
-          <td>2,492</td>
-          <td>2,797</td>
-          <td>3,745</td>
-        </tr>
-
-        <tr><td><strong>25</strong></td><td>0,684</td><td>1,316</td><td>1,708</td><td>2,060</td><td>2,485</td><td>2,787</td><td>3,725</td></tr>
-        <tr><td><strong>26</strong></td><td>0,684</td><td>1,315</td><td>1,706</td><td>2,056</td><td>2,479</td><td>2,779</td><td>3,707</td></tr>
-        <tr><td><strong>27</strong></td><td>0,684</td><td>1,314</td><td>1,703</td><td>2,052</td><td>2,473</td><td>2,771</td><td>3,690</td></tr>
-        <tr><td><strong>28</strong></td><td>0,683</td><td>1,313</td><td>1,701</td><td>2,048</td><td>2,467</td><td>2,763</td><td>3,674</td></tr>
-        <tr><td><strong>29</strong></td><td>0,683</td><td>1,311</td><td>1,699</td><td>2,045</td><td>2,462</td><td>2,756</td><td>3,659</td></tr>
-        <tr><td><strong>30</strong></td><td>0,683</td><td>1,310</td><td>1,697</td><td>2,042</td><td>2,457</td><td>2,750</td><td>3,646</td></tr>
-        <tr><td><strong>40</strong></td><td>0,681</td><td>1,303</td><td>1,684</td><td>2,021</td><td>2,423</td><td>2,704</td><td>3,551</td></tr>
-        <tr><td><strong>60</strong></td><td>0,679</td><td>1,296</td><td>1,671</td><td>2,000</td><td>2,390</td><td>2,660</td><td>3,460</td></tr>
-        <tr><td><strong>120</strong></td><td>0,677</td><td>1,289</td><td>1,658</td><td>1,980</td><td>2,358</td><td>2,617</td><td>3,373</td></tr>
-        <tr><td><strong>\(\infty\)</strong></td><td>0,674</td><td>1,282</td><td>1,645</td><td>1,960</td><td>2,326</td><td>2,576</td><td>3,291</td></tr>
-      </tbody>
-    </table>
-  </div>
-
-  <p>Per comprovar si la diferència observada entre la mitjana de les maduixes ecològiques i la de les convencionals és real o bé es deu simplement a l'atzar del mostreig, s'utilitza la <strong>taula de valors crítics de la <em>t</em> de Student</strong> (inventada per William Sealy Gosset sota el pseudònim «Student» l'any 1908 per treballar amb mostres petites). Aquesta taula ens proporciona el <strong>valor llindar (\(t_{\text{crit}}\))</strong> que el nostre estadístic calculat ha de superar per poder afirmar que hi ha diferències estadísticament significatives.</p>
+      <tr><td><strong>23</strong></td><td>0,685</td><td>1,319</td><td>1,714</td><td>2,069</td><td>2,500</td><td>2,807</td><td>3,768</td></tr>
+      <tr><td><strong>24</strong></td><td>0,685</td><td>1,318</td><td>1,711</td><td>2,064</td><td>2,492</td><td>2,797</td><td>3,745</td></tr>
+      <tr><td><strong>25</strong></td><td>0,684</td><td>1,316</td><td>1,708</td><td>2,060</td><td>2,485</td><td>2,787</td><td>3,725</td></tr>
+      <tr><td><strong>26</strong></td><td>0,684</td><td>1,315</td><td>1,706</td><td>2,056</td><td>2,479</td><td>2,779</td><td>3,707</td></tr>
+      <tr><td><strong>27</strong></td><td>0,684</td><td>1,314</td><td>1,703</td><td>2,052</td><td>2,473</td><td>2,771</td><td>3,690</td></tr>
+      <tr><td><strong>28</strong></td><td>0,683</td><td>1,313</td><td>1,701</td><td>2,048</td><td>2,467</td><td>2,763</td><td>3,674</td></tr>
+      <tr><td><strong>29</strong></td><td>0,683</td><td>1,311</td><td>1,699</td><td>2,045</td><td>2,462</td><td>2,756</td><td>3,659</td></tr>
+      <tr><td><strong>30</strong></td><td>0,683</td><td>1,310</td><td>1,697</td><td>2,042</td><td>2,457</td><td>2,750</td><td>3,646</td></tr>
+      <tr><td><strong>40</strong></td><td>0,681</td><td>1,303</td><td>1,684</td><td>2,021</td><td>2,423</td><td>2,704</td><td>3,551</td></tr>
+      <tr><td><strong>60</strong></td><td>0,679</td><td>1,296</td><td>1,671</td><td>2,000</td><td>2,390</td><td>2,660</td><td>3,460</td></tr>
+      <tr><td><strong>120</strong></td><td>0,677</td><td>1,289</td><td>1,658</td><td>1,980</td><td>2,358</td><td>2,617</td><td>3,373</td></tr>
+      <tr><td><strong></strong></td><td>0,674</td><td>1,282</td><td>1,645</td><td>1,960</td><td>2,326</td><td>2,576</td><td>3,291</td></tr>
+    </tbody>
+  </table>
+</div>alt="Taula de valors crítics de la distribució t de Student" style="max-width: 100%; height: auto; display: block; margin: 0.8rem auto; border-radius: 6px; border: 1px solid #e0e0e0;">
+  <p>Per comprovar si la diferència observada entre la mitjana de les maduixes ecològiques i la de les convencionals és real o bé es deu simplement a l'atzar del mostreig, s'utilitza la <strong>taula de valors crítics de la <em>t</em> de Student</strong> (inventada per William Sealy Gosset sota el pseudònim «Student» l'any 1908 per treballar amb mostres petites). Aquesta taula ens proporciona el <strong>valor llindar (tcrit)</strong> que el nostre estadístic calculat ha de superar per poder afirmar que hi ha diferències estadísticament significatives.</p>
   <p>Per llegir-la correctament cal creuar dues dades fonamentals:</p>
   <ul style="margin: .4rem 0 .8rem;">
-    <li><strong>Els graus de llibertat (\(df\) o \(\nu\), a la columna vertical de l'esquerra):</strong> Indiquen quanta informació independent tenim en la mostra (\(df = n_A + n_B - 2 = 13 + 13 - 2 = 24\)). Com més gran és la mida de la mostra (\(n\)), més graus de llibertat tenim i més s'assembla la corba de Student a una distribució normal (campana de Gauss), fent que el valor crític exigit sigui cada vegada més baix. En el nostre estudi amb \(df = 24\), ens situem a la fila corresponent al 24.</li>
-    <li><strong>El nivell de significació (\
+    <li><strong>Els graus de llibertat (df o , a la columna vertical de l'esquerra):</strong> Indiquen quanta informació independent tenim en la mostra. Com més gran és la mida de la mostra (n), més graus de llibertat tenim i més s'assembla la corba de Student a una distribució normal (campana de Gauss), fent que el valor crític exigit sigui cada vegada més baix. En el nostre estudi amb df=22, ens situem a la fila corresponent al 22.</li>
+    <li><strong>El nivell de significació (, a la fila horitzontal superior):</strong> Representa el marge màxim d'error de tipus I que estem disposats a assumir (és a dir, la probabilitat de concloure que hi ha diferència quan en realitat no n'hi ha). En ciències experimentals i agronomia s'utilitza per conveni un <strong>=0,05</strong> (un 5% d'error màxim, equivalent a un nivell de confiança del 95%). A la taula cal vigilar molt si estem fent un <strong>contrast bilateral</strong> (dues cues, on  es divideix en /2=0,025 a cada extrem i dona tcrit=2,080) o un <strong>contrast unilateral</strong> (una sola cua, on tot el 5% es concentra en una direcció i dona tcrit=1,721).</li>
+  </ul>
+  <p style="margin-bottom: 0;">Una vegada obtingut aquest valor de referència a la taula, la regla de decisió és directa: si el valor absolut de la nostra t calculada és <strong>més gran</strong> que el tcrit de la taula (t&gt;tcrit), ens situem a la regió crítica, rebutgem la hipòtesi nul·la (H0) i demostrem que la diferència entre cultius és estadísticament significativa; en canvi, si t&lt;tcrit, no tenim prou evidència per descartar l'atzar.</p>
+</div>
+
+<!-- ============================================================ -->
+<h2>1. Dades extretes de l'article</h2>
+
+<div class="taula-wrap">
+  <table class="resum">
+    <thead>
+      <tr>
+        <th>Grup</th>
+        <th>n</th>
+        <th>Mitjana x</th>
+        <th>SD s</th>
+        <th>Variància s2</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Ecològic (A)</td>
+        <td>13</td>
+        <td>0.621</td>
+        <td>0.015</td>
+        <td>0,000225</td>
+      </tr>
+      <tr>
+        <td>Convencional (B)</td>
+        <td>13</td>
+        <td>0.566</td>
+        <td>0.015</td>
+        <td>0,000225</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+
+<!-- ============================================================ -->
+<h2>2. Càlcul del test t de Welch</h2>
+
+<div class="calc">
+  <div class="et">Estadístic t</div>
+  \[
+    t = \frac{0{,}60 - 0{,}566}{\sqrt{\dfrac{0{,}03}{12} + \dfrac{0{,}03}{12}}}
+      = \frac{0{,}054}{\sqrt{0{,}00001875 + 0{,}00001875}}
+      = \frac{0{,}054}{0{,}006124} \approx 8{,}82
+  \]
+</div>
+
+<div class="calc">
+  <div class="et">Graus de llibertat de Welch</div>
+  \[
+    df = \frac{(0{,}00001875 + 0{,}00001875)^2}{\dfrac{0{,}00001875^2}{11} + \dfrac{0{,}00001875^2}{11}}
+       = \frac{0{,}0000375^2}{0{,}00000000003196 + 0{,}00000000003196}
+       \approx 22{,}0 \;\to\; 22
+  \]
+</div>
+
+<!-- ============================================================ -->
+<h2>3. Comparació amb la taula t (α = 0,05)</h2>
+
+<div class="taula-wrap">
+  <table class="comparacio">
+    <thead>
+      <tr>
+        <th>Tipus de contrast</th>
+        <th>Valor crític tcrit</th>
+        <th>Comparació</th>
+        <th>Decisió</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr class="bil">
+        <td><strong>Bilateral</strong><br><span style="font-size:.8rem">(α/2 = 0,025, df = 22)</span></td>
+        <td>2,080</td>
+        <td>1,915<2,080</td>
+        <td class="no">❌ No rebutgem H₀</td>
+      </tr>
+      <tr class="uni">
+        <td><strong>Unilateral</strong><br><span style="font-size:.8rem">(α = 0,05, df = 22)</span></td>
+        <td>1,721</td>
+        <td>1,915>1,721</td>
+        <td class="ok">✅ Rebutgem H₀</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+
+<!-- ============================================================ -->
+<h2>4. Conclusions</h2>
+
+<div class="dues-cols">
+  <div class="bil">
+    <h4>Conclusió bilateral</h4>
+    <p>
+      Amb un contrast <strong>bilateral</strong> (α = 0,05), t=8,82
+      <strong>no supera</strong> el valor crític t0,025(21)=2,080.
+    </p>
+    <p>
+      Per tant, <strong>no hi ha evidència suficient</strong> per afirmar que el contingut de licopè
+      difereixi entre tomàquets ecològics i convencionals. La diferència observada
+      (0,90 mg/100 g) podria ser deguda a l'atzar mostral.
+    </p>
+  </div>
+  <div class="uni">
+    <h4>Conclusió unilateral</h4>
+    <p>
+      Si <strong>abans de veure les dades</strong> haguéssim formulat la hipòtesi direccional
+      H1:eco>conv (per exemple, perquè estudis previs suggereixen que l'estrès
+      de la planta afavoreix la síntesi de licopè), amb un contrast <strong>unilateral</strong> (α = 0,05),
+      t=8,82 <strong>sí supera</strong> el valor crític t0,05(21)=1,721.
+    </p>
+    <p>
+      Conclouríem que el tomàquet ecològic té <strong>significativament més licopè</strong>
+      que el convencional.
+    </p>
+  </div>
+</div>
+
+<!-- ============================================================ -->
+<h2>5. Lliçó didàctica</h2>
+
+<div class="box avís">
+  <strong>⚠️ El mateix conjunt de dades pot donar conclusions oposades segons el tipus de contrast!</strong>
+  <ul style="margin:.5rem 0 0">
+    <li><strong>Bilateral</strong> → més conservador, més difícil rebutjar H₀.</li>
+    <li><strong>Unilateral</strong> → més potent, però <strong>només vàlid si la direcció s'havia decidit abans de mirar les dades</strong>.</li>
+    <li>Triar unilateral <em>després</em> de veure que el bilateral no és significatiu és <strong>mala praxi</strong> (infla el risc d'error tipus I).</li>
+  </ul>
+</div>
+
+<div class="box result">
+  <strong>Resum en una línia:</strong> Amb les mateixes dades (t=8,82, df = 22):
+  bilateral → <strong>no significatiu</strong>; unilateral → <strong>significatiu</strong>.
+  La diferència és que el bilateral reparteix α entre les dues cues i exigeix un t
+  més gran per rebutjar H₀.
+</div>
+
+</body>
+</html>
+
